@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Consent</title>
+    <meta name="description" content="A simple cookie consent popup component.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mock-page" aria-hidden="true">
+        <header class="mock-nav">
+            <div class="mock-logo"></div>
+            <div class="mock-links">
+                <div class="mock-link"></div>
+                <div class="mock-link"></div>
+                <div class="mock-link"></div>
+            </div>
+        </header>
+
+        <main class="mock-body">
+            <div class="mock-hero"></div>
+            <div class="mock-banner"></div>
+            <div class="mock-text-grid">
+                <div class="mock-line short"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line long"></div>
+                <div class="mock-line medium"></div>
+            </div>
+            <div class="mock-blocks">
+                <div class="mock-block"></div>
+                <div class="mock-block"></div>
+            </div>
+        </main>
+    </div>
+
+    <div class="cookie-popup" id="cookie-banner" role="dialog" aria-live="polite" aria-labelledby="cookie-desc">
+        <button class="cookie-close-btn" id="cookie-close" aria-label="Close cookie consent">&times;</button>
+
+        <div class="cookie-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2A10 10 0 1 0 22 12A10 10 0 0 0 12 2ZM8.5 7.5A1.5 1.5 0 1 1 7 9A1.5 1.5 0 0 1 8.5 7.5ZM6.5 14.5A1.5 1.5 0 1 1 5 16A1.5 1.5 0 0 1 6.5 14.5ZM12 18a1.5 1.5 0 1 1-1.5-1.5A1.5 1.5 0 0 1 12 18Zm1.5-6.5a1.5 1.5 0 1 1-1.5 1.5A1.5 1.5 0 0 1 13.5 11.5Zm3.5 5a1.5 1.5 0 1 1-1.5 1.5A1.5 1.5 0 0 1 17 16.5Zm1-5A1.5 1.5 0 1 1 16.5 10A1.5 1.5 0 0 1 18 11.5ZM15.5 6A1.5 1.5 0 1 1 14 7.5A1.5 1.5 0 0 1 15.5 6Z"/>
+            </svg>
+        </div>
+
+        <div class="cookie-content">
+            <p id="cookie-desc">We use cookies to improve your user experience.</p>
+        </div>
+
+        <button class="cookie-accept-btn" id="cookie-accept">I like Cookies</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
